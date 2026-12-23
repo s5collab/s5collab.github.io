@@ -25,7 +25,7 @@ en: &DEFAULT_EN
 
   publications:
     title: "Publications"
-    text: "Peer-reviewed and submitted publications from the S⁵ collaboration. The full list of S⁵ publications on ADS is available <a href='https://ui.adsabs.harvard.edu/public-libraries/OLm3sdMXQOWK5cwYL5hfsg' target='_blank' rel='noopener noreferrer'>here</a>."
+    text: "Peer-reviewed and submitted publications from the S⁵ collaboration. The full list of S⁵ publications on SciX (formerly ADS) is available <a href='https://scixplorer.org/public-libraries/OLm3sdMXQOWK5cwYL5hfsg' target='_blank' rel='noopener noreferrer'>here</a>."
     section: publications
 
   surveys:
@@ -34,7 +34,7 @@ en: &DEFAULT_EN
     section: surveys
     list:
       - title: "S⁵-Streams"
-        desc: "This is the main survey of streams in the halo of the Milky Way. The goal is to measure radial velocities and metallicities of stream members. S⁵ made the first spectroscopic observations of the DES streams, and has now mapped over 20 streams both inside and outside of Dark Energy Survey footprint. The [First Public Data Release](#data) of the S⁵ was on April 24, 2021 containing data derived from all observations taken between 2018-2019."
+        desc: "This is the main survey of streams in the halo of the Milky Way. The goal is to measure radial velocities and metallicities of stream members. S⁵ made the first spectroscopic observations of the DES streams, and has now mapped over 20 streams both inside and outside of Dark Energy Survey footprint. The [First Public Data Release](#data) of the S⁵ was on April 24, 2021 containing data derived from all observations taken between 2018-2019. The Second Public Data Release (DR2), covering all observations taken between 2018 and 2023, is expected in early 2027."
         icon: ngc5907.jpg #https://commons.wikimedia.org/wiki/File:Ngc5907_stellar_stream.jpg
         image_caption: "NGC5907 and the faint stellar stream that loops it • Credit: R. Jay GaBany • CC BY-SA 3.0"
         image_link: https://commons.wikimedia.org/wiki/File:Ngc5907_stellar_stream.jpg

@@ -15,12 +15,12 @@ alt: "An artist’s impression of S⁵-HVS1’s ejection by Sagittarius&nbsp;A*,
 
 The star S⁵-HVS1 was observed as part of our general S⁵-Halo survey. It was discovered to have a radial velocity with respect to the Sun of over 1000 km&nbsp;s⁻¹, and a total velocity of the star in the Galactic rest frame of over 1700 km&nbsp;s⁻¹. It was first hypervelocity star that could be confidently associated with the Galactic Centre, and the first observed example of star ejected from the Galactic centre by the Hills Mechanism.
 
-##### Our peer-reviwed journal article
-* [**Discovery of a nearby 1700 km&nbsp;s⁻¹ star ejected from the Milky Way by Sgr A\***](https://ui.adsabs.harvard.edu/abs/2020MNRAS.491.2465K)<br/>Koposov, Sergey E. *et al.* (2020) MNRAS **491** 2465 <small>([doi:10.1093/mnras/stz3081](https://doi.org/10.1093/mnras/stz3081), [arXiv:1907.11725](https://arxiv.org/abs/arXiv:1907.11725))</small>
+##### Our peer-reviewed journal article
+* [**Discovery of a nearby 1700 km&nbsp;s⁻¹ star ejected from the Milky Way by Sgr A\***](https://scixplorer.org/abs/2020MNRAS.491.2465K/abstract)<br/>Koposov, Sergey E. *et al.* (2020) MNRAS **491** 2465 <small>([doi:10.1093/mnras/stz3081](https://doi.org/10.1093/mnras/stz3081), [arXiv:1907.11725](https://arxiv.org/abs/arXiv:1907.11725))</small>
 
 ##### The press release and images
 * [Our primary press release](https://www.cmu.edu/physics/news-events/news-archive/2019/koposov-runaway-star.html) (Carnegie Mellon University)
-* [Our press release images and videos](https://S⁵collab.github.io/hyper_velocity_star_press_release/)
+* [Our press release images and videos](https://s5collab.github.io/hyper_velocity_star_press_release/)
 
 ##### Read the press coverage
 * [Hypervelocity star ejected from centre of the Milky Way by supermassive black hole](https://www.abc.net.au/news/science/2019-11-13/hypervelocity-star-ejected-galactic-centre/11694274) (ABC)
@@ -29,7 +29,7 @@ The star S⁵-HVS1 was observed as part of our general S⁵-Halo survey. It was 
 * [Supermassive black hole throws star out of Milky Way galaxy at speed of 3.7 million mph](https://www.cbsnews.com/news/black-hole-supermassive-black-hole-throws-star-out-of-milky-way-galaxy-3point7-million-mph-today/) (CBS)
 * [Supermassive Black Hole Ejects Star From Milky Way Galaxy](https://www.forbes.com/sites/drdonlincoln/2019/11/13/supermassive-black-hole-ejects-star-from-milky-way-galaxy) (Forbes)
 * [Superfast star found leaving Milky Way at 1,700km per second](https://www.theguardian.com/science/2019/nov/13/superfast-star-found-leaving-milky-way-at-1700km-per-second) (Guardian)
-* [Star spotted flying through universe at blistering speed after being thrown out by black hole](https://www.independent.co.uk/life-style/gadgets-and-tech/news/star-space-black-hole-galaxy-universe-sagittarius-a9203011.html) (Indepenent)
+* [Star spotted flying through universe at blistering speed after being thrown out by black hole](https://www.independent.co.uk/life-style/gadgets-and-tech/news/star-space-black-hole-galaxy-universe-sagittarius-a9203011.html) (Independent)
 * [We spotted a star moving so fast it will enter intergalactic space](https://www.newscientist.com/article/2212369-we-spotted-a-star-moving-so-fast-it-will-enter-intergalactic-space/) (New Scientist)
 * [A Black Hole Threw a Star Out of the Milky Way Galaxy](https://www.nytimes.com/2019/11/14/science/stars-black-hole-milky-way.html) (New York Times)
 * [Supermassive Black Hole Ejected a Star That Will 'Leave the Galaxy and Never Return'](https://www.newsweek.com/supermassive-black-hole-ejected-star-leave-galaxy-1471483) (Newsweek)

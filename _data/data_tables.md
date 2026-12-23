@@ -16,13 +16,13 @@ We provide machine-readable versions of large tables published in our papers:<br
   
 ###### [T. S. Li et al (2021)](https://doi.org/10.3847/1538-4357/abeb18) • Broken into Pieces: ATLAS and Aliqa Uma as One Single Stream
 There is a [GitHub repository of data](https://github.com/s5collab/ATLAS_AliqaUma) for this paper:
-  * Table 1: Radial velocites, metallicities of member stars
+  * Table 1: Radial velocities, metallicities of member stars
   * Table 2: Distance moduli of blue horizontal branch stars and RR Lyrae stars
   * The STAN model used to model the 2-D density distribution of stars with splines
   * The best-fit stream and its associated orbit
 
 ###### [Koposov et al (2023)](https://doi.org/10.1093/mnras/stad551) • Probing the Milky Way and Magellanic Clouds potentials with the 6D map of the Orphan–Chenab stream
-There is a [Zenodo repository of data](https://zenodo.org/records/7644540) for the paper, incuding
+There is a [Zenodo repository of data](https://zenodo.org/records/7644540) for the paper, including
    * The Stan models used to extract stellar stream properties
    * The measurement of radial velocity, stream track on the the sky, proper motions and stream densities for Orphan-Chenab.
    * The list of candidate OC stream members from S5 and other surveys. 
@@ -38,7 +38,12 @@ There is a [Zenodo repository of data](https://zenodo.org/records/7644540) for t
 ###### [Yang et al (2025)](https://doi.org/10.3847/1538-4357/adc57c) • Flipping of the Tidal Tails of the Ophiuchus Stream due to the Decelerating Galactic Bar
    * [Table 1](tables/apjadc57ct1_mrt.txt): High-probability members of the Ophiuchus stream
 
-###### [Sandford et al (2026)](https://doi.org/10.48550/arXiv.2509.02546) • Chemodynamics of Boötes I with S⁵: Revised Velocity Gradient, Dark Matter Density, and Galactic Chemical Evolution Constraints
+###### [Sandford et al (2026)](https://doi.org/10.3847/1538-4357/ae2fe5) • Chemodynamics of Boötes I with S⁵: Revised Velocity Gradient, Dark Matter Density, and Galactic Chemical Evolution Constraints
    * [Table 1A](tables/BooI_final_catalog.ecsv): Membership list of Boötes I
 
-
+###### [T. S. Li et al (2026)](https://doi.org/10.33232/001c.175889) • Boötes III is a Tidally Disrupting Ultra-Faint Dwarf Galaxy on an Eccentric Polar Orbit
+There is a [GitHub repository](https://github.com/s5collab/boo3) with the analysis code and data for this paper, including:
+   * [Table 3](https://github.com/s5collab/boo3/blob/main/output/boo3_21mem_machine_readable.csv): High-probability members of Boötes III
+   * [Table 4](https://github.com/s5collab/boo3/blob/main/output/boo3_5rrl_machine_readable.csv): RR Lyrae stars used for the distance to Boötes III
+   * [Input catalog](https://github.com/s5collab/boo3/blob/main/data/boo3_input_120.csv): The 120 stars used in the mixture model fit
+   * [Zenodo repository](https://doi.org/10.5281/zenodo.25097135): *N*-body simulation data

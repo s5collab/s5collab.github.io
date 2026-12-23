@@ -180,7 +180,7 @@ def create_webpage(library_id, md_pub_file, title, subtitle):
                 markdown_str = "* "
                 title_str = (
                     f"[**{get_title_str(pub)}**]"
-                    f"(https://ui.adsabs.harvard.edu/abs/{quote(pub['bibcode'])})"
+                    f"(https://scixplorer.org/abs/{quote(pub['bibcode'])}/abstract)"
                 )
                 author_str = get_author_str(pub)
                 year_str = f"({pub['year']})"

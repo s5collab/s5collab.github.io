@@ -19,9 +19,9 @@ baseurl: "" # the subpath of your site, e.g. /blog
 
 browser_title: S⁵ • Southern Stellar Stream Spectroscopic Survey
 title      : S⁵ Collaboration
-email      : jeffrey.simpson@unsw.edu.au #this is also the email contact forms will go to
+email      : ting.li@astro.utoronto.ca #this is also the email contact forms will go to
 description: "The Southern Stellar Stream Spectroscopic Survey"
-author     : Jeffrey Simpson
+author     : S⁵ Collaboration
 # logo:     #optional, defaults to site title
   # path: assets\img\s5-favicon.png
   # height: 60 #height in px, defaults to 52px

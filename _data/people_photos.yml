@@ -89,17 +89,6 @@ people:
     role: "S⁵ Proper motion coordinator"
     image: assets/img/team/NoraShipp.jpg
 
-  - name: "Jeffrey Simpson"
-    role: "S⁵ Website coordinator"
-    image: assets/img/team/JeffreySimpson.jpg
-    social:
-      - url: https://jeffreysimpson.github.io
-        icon: fa fa-home
-      - url: mailto:jeffrey_simpson@icloud.com
-        icon: fas fa-envelope
-      - url: https://twitter.com/fadastra
-        icon: fab fa-twitter
-
   - name: "Joshua Speagle"
     affiliation: "University of Toronto"
     image: assets/img/team/JoshuaSpeagle.jpg
